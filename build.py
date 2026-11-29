@@ -21,6 +21,9 @@ PAGES = {
         "empty": ("첫 꿀템은 11월 12일 저녁에 올라와요.", ""),
         # item: dict(name, note, date "11.12", thumb "img/x.jpg", links=[(shop, url)])
         "items": [
+            dict(name="오르골 스노우볼 랜턴", date="11.29", thumb="img/snow.jpg",
+                 note="불을 켜면 랜턴 안에서 눈이 날리고 오르골이 울려요. 영상 속 트리 디자인은 옵션(타입·종류)에서 확인하고 골라 주세요. 배송비 3,000원은 따로 붙어요.",
+                 links=[("naver", "https://naver.me/F6QXiKPZ")]),
             dict(name="전기 방석", date="11.27", thumb="img/seat.jpg",
                  note="의자에 끈으로 묶어 쓰는 등받이 일체형 전기 방석이에요. 전원을 연결해서 쓰고, 옵션에서 색(다크핑크 등)과 온열 옵션(스마트 디지털 듀얼 타이머 온열)을 꼭 골라 주세요. 해외직배송이라 배송은 상품 상세에서 확인해 주세요.",
                  links=[("naver", "https://naver.me/GkINC6Wu")]),
@@ -45,9 +48,6 @@ PAGES = {
             dict(name="가온 앞유리 성에방지 커버 SB101", date="11.19", thumb="img/car.jpg",
                  note="자기 전에 앞유리에 덮어 두고 아침에 걷어내면 성에 긁을 일이 없어요. 영상 속 상품과 구성이 조금 다를 수 있으니 상품 상세에서 확인해 주세요.",
                  links=[("naver", "https://naver.me/FBMTxHPE")]),
-            dict(name="오르골 스노우볼 랜턴 (옵션 '트리')", date="11.18", thumb="img/snow.jpg",
-                 note="불을 켜면 랜턴 안에서 눈이 날리고 오르골이 울려요. 영상 속 디자인은 옵션에서 '트리'를 고르면 돼요.",
-                 links=[("naver", "https://naver.me/F6QXiKPZ")]),
             dict(name="라슈에뜨 자석 키친타올 홀더 (냉장고 선반)", date="11.17", thumb="img/tissue.jpg",
                  note="냉장고 옆면에 자석으로 붙이는 홀더예요. 둘로 나뉘어서 폭을 맞춰 붙이면 키친타월 롤과 물티슈가 올라가요.",
                  links=[("naver", "https://naver.me/5AuvVRlT")]),
