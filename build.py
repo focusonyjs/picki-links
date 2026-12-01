@@ -21,6 +21,9 @@ PAGES = {
         "empty": ("첫 꿀템은 11월 12일 저녁에 올라와요.", ""),
         # item: dict(name, note, date "11.12", thumb "img/x.jpg", links=[(shop, url)])
         "items": [
+            dict(name="LP 인덕션 매트", date="12.1", thumb="img/mat.jpg",
+                 note="인덕션 위에 깔고 냄비를 올려 쓰는 LP 모양 실리콘 매트예요. 크기는 옵션에서 20cm·24cm 중에 골라 주세요. 배송비 3,000원은 따로 붙어요.",
+                 links=[("naver", "https://naver.me/G7NmDz9P")]),
             dict(name="오르골 스노우볼 랜턴", date="11.29", thumb="img/snow.jpg",
                  note="불을 켜면 랜턴 안에서 눈이 날리고 오르골이 울려요. 영상 속 트리 디자인은 옵션(타입·종류)에서 확인하고 골라 주세요. 배송비 3,000원은 따로 붙어요.",
                  links=[("naver", "https://naver.me/F6QXiKPZ")]),
