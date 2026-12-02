@@ -21,6 +21,9 @@ PAGES = {
         "empty": ("첫 꿀템은 11월 12일 저녁에 올라와요.", ""),
         # item: dict(name, note, date "11.12", thumb "img/x.jpg", links=[(shop, url)])
         "items": [
+            dict(name="꽃뚱오리 무드등", date="12.2", thumb="img/duck.jpg",
+                 note="머리에 데이지 꽃을 단 오리 무드등이에요. 몸통을 꾹 누르면 켜지고, 누를 때마다 밝기가 바뀌어요. 옵션이 여러 개라 '01. 꽃뚱오리'로 골라야 영상 속 오리예요. 배송비는 상품 상세에서 확인해 주세요.",
+                 links=[("naver", "https://naver.me/551FyJE6")]),
             dict(name="LP 인덕션 매트", date="12.1", thumb="img/mat.jpg",
                  note="인덕션 위에 깔고 냄비를 올려 쓰는 LP 모양 실리콘 매트예요. 크기는 옵션에서 20cm·24cm 중에 골라 주세요. 배송비 3,000원은 따로 붙어요.",
                  links=[("naver", "https://naver.me/G7NmDz9P")]),
