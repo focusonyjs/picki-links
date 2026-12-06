@@ -21,6 +21,9 @@ PAGES = {
         "empty": ("첫 꿀템은 11월 12일 저녁에 올라와요.", ""),
         # item: dict(name, note, date "11.12", thumb "img/x.jpg", links=[(shop, url)])
         "items": [
+            dict(name="뚱오리 실리콘 무드등", date="12.6", thumb="img/sil.jpg",
+                 note="오리 부리가 버튼인 실리콘 무드등이에요. 짧게 누르면 켜지고, 길게 누르면 밝기가 바뀌고, 두 번 누르면 15분 뒤에 꺼져요. 어댑터(+2,500원)는 선택 옵션이고, 배송비 3,000원은 따로 붙어요.",
+                 links=[("naver", "https://naver.me/5zU9oRMx")]),
             dict(name="군용 핫팩 160g 60개", date="12.3", thumb="img/hotpack.jpg",
                  note="160g짜리 큼직한 군용 핫팩 60개 묶음이에요. 60개에 4만 원대라 한 개에 600원대예요. 옵션에서 수량을 60개로 골라야 영상 속 묶음이에요. 사용 시간은 상품 상세에서 확인하고, 배송비 3,500원은 따로 붙어요.",
                  links=[("naver", "https://naver.me/xG0QiRB4")]),
