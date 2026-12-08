@@ -21,6 +21,9 @@ PAGES = {
         "empty": ("첫 꿀템은 11월 12일 저녁에 올라와요.", ""),
         # item: dict(name, note, date "11.12", thumb "img/x.jpg", links=[(shop, url)])
         "items": [
+            dict(name="후드 바라클라바", date="12.8", thumb="img/bala.jpg",
+                 note="머리부터 목까지 한 번에 덮는 후드형 바라클라바예요. 영상에 나온 색은 폴라후드 기모 블랙이에요. 가격은 1만 원대고, 배송비는 무료예요.",
+                 links=[("naver", "https://naver.me/5Vxk5rKO")]),
             dict(name="뚱오리 실리콘 무드등", date="12.6", thumb="img/sil.jpg",
                  note="오리 부리가 버튼인 실리콘 무드등이에요. 짧게 누르면 켜지고, 길게 누르면 밝기가 바뀌고, 두 번 누르면 15분 뒤에 꺼져요. 어댑터(+2,500원)는 선택 옵션이고, 배송비 3,000원은 따로 붙어요.",
                  links=[("naver", "https://naver.me/5zU9oRMx")]),
