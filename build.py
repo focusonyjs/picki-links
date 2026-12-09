@@ -21,6 +21,9 @@ PAGES = {
         "empty": ("첫 꿀템은 11월 12일 저녁에 올라와요.", ""),
         # item: dict(name, note, date "11.12", thumb "img/x.jpg", links=[(shop, url)])
         "items": [
+            dict(name="히트키퍼 현관 문풍지", date="12.9", thumb="img/heatkeeper-door.jpg",
+                 note="현관문 테두리나 아래쪽에 잘라 붙이는 폼 문풍지예요. 영상 속 20m 한 롤은 22,900원이고 배송비는 무료예요.",
+                 links=[("naver", "https://naver.me/GFs5K5mI")]),
             dict(name="후드 바라클라바", date="12.8", thumb="img/bala.jpg",
                  note="머리부터 목까지 한 번에 덮는 후드형 바라클라바예요. 영상에 나온 색은 폴라후드 기모 블랙이에요. 가격은 1만 원대고, 배송비는 무료예요.",
                  links=[("naver", "https://naver.me/5Vxk5rKO")]),
