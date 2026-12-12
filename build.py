@@ -21,6 +21,9 @@ PAGES = {
         "empty": ("첫 꿀템은 11월 12일 저녁에 올라와요.", ""),
         # item: dict(name, note, date "11.12", thumb "img/x.jpg", links=[(shop, url)])
         "items": [
+            dict(name="산토초이 난방텐트", date="12.12", thumb="img/tent.jpg",
+                 note="침대 위에 씌워 쓰는 난방텐트예요. 영상 속 1~2인용은 24,800원이고, 큰 사이즈는 추가금이 붙어요. 배송비는 3,000원이에요.",
+                 links=[("naver", "https://naver.me/GM3rKIo8")]),
             dict(name="히트키퍼 현관 문풍지", date="12.9", thumb="img/heatkeeper-door.jpg",
                  note="현관문 테두리나 아래쪽에 잘라 붙이는 폼 문풍지예요. 영상 속 20m 한 롤은 22,900원이고 배송비는 무료예요.",
                  links=[("naver", "https://naver.me/GFs5K5mI")]),
