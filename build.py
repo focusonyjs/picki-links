@@ -21,6 +21,9 @@ PAGES = {
         "empty": ("첫 꿀템은 11월 12일 저녁에 올라와요.", ""),
         # item: dict(name, note, date "11.12", thumb "img/x.jpg", links=[(shop, url)])
         "items": [
+            dict(name="솔리드 미니 온풍기", date="12.13", thumb="img/heater.jpg",
+                 note="발 가까이에 두고 쓰는 미니 온풍기예요. 손잡이가 있어 들고 옮길 수 있고, 다이얼로 송풍·온풍·열풍을 골라요. 색은 화이트·옐로우·그린 중에 옵션에서 고르고, 가격은 41,900원에 무료배송이에요. 전기 제품이니 사용 설명서를 먼저 확인해 주세요.",
+                 links=[("naver", "https://naver.me/GcApJDq5")]),
             dict(name="산토초이 난방텐트", date="12.12", thumb="img/tent.jpg",
                  note="침대 위에 씌워 쓰는 난방텐트예요. 영상 속 1~2인용은 24,800원이고, 큰 사이즈는 추가금이 붙어요. 배송비는 3,000원이에요.",
                  links=[("naver", "https://naver.me/GM3rKIo8")]),
