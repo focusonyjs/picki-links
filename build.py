@@ -21,6 +21,9 @@ PAGES = {
         "empty": ("첫 꿀템은 11월 12일 저녁에 올라와요.", ""),
         # item: dict(name, note, date "11.12", thumb "img/x.jpg", links=[(shop, url)])
         "items": [
+            dict(name="티나인랩 TN-3000 보풀제거기", date="12.15", thumb="img/lint1214.jpg",
+                 note="니트를 편 상태에서 기기를 가볍게 밀고, 보풀이 찬 통은 빼서 비워요. 12월 15일 기준 판매가는 39,800원이에요. 제주와 섬 지역을 제외하면 무료배송이에요.",
+                 links=[("naver", "https://naver.me/G6RTiy9h")]),
             dict(name="솔리드 미니 온풍기", date="12.13", thumb="img/heater.jpg",
                  note="발 가까이에 두고 쓰는 미니 온풍기예요. 손잡이가 있어 들고 옮길 수 있고, 다이얼로 송풍·온풍·열풍을 골라요. 색은 화이트·옐로우·그린 중에 옵션에서 고르고, 가격은 41,900원에 무료배송이에요. 전기 제품이니 사용 설명서를 먼저 확인해 주세요.",
                  links=[("naver", "https://naver.me/GcApJDq5")]),
