@@ -21,6 +21,9 @@ PAGES = {
         "empty": ("첫 꿀템은 11월 12일 저녁에 올라와요.", ""),
         # item: dict(name, note, date "11.12", thumb "img/x.jpg", links=[(shop, url)])
         "items": [
+            dict(name="생활탐구 자석 접이식 수건 건조대 L", date="12.17", thumb="img/rack1214.jpg",
+                 note="세탁기 옆면에 자석이 붙는지 먼저 확인하세요. 수건을 걷은 뒤에는 건조대를 접어 둘 수 있어요. 12월 17일 기준 화이트 L은 19,800원이고 배송비는 3,000원이에요.",
+                 links=[("naver", "https://naver.me/Gmp29bSD")]),
             dict(name="브뤼크 부피순삭 이불 압축파우치", date="12.16", thumb="img/pouch1214.jpg",
                  note="이불을 넣고 위쪽 지퍼로 입구를 닫은 뒤 옆의 압축용 지퍼를 잠가 부피를 줄여요. 12월 14일 확인 기준 베이지 60 × 50cm 두 장에 25,700원이고 무료배송이에요.",
                  links=[("naver", "https://naver.me/GP2ZBF2G")]),
