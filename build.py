@@ -21,6 +21,9 @@ PAGES = {
         "empty": ("첫 꿀템은 11월 12일 저녁에 올라와요.", ""),
         # item: dict(name, note, date "11.12", thumb "img/x.jpg", links=[(shop, url)])
         "items": [
+            dict(name="순수백과 편백수 스프레이 500mL+70mL", date="12.19", thumb="img/spray1216.jpg",
+                 note="옷이나 패브릭 소파에 뿌리는 편백수 스프레이예요. 500mL와 70mL 각 한 병이 든 세트는 12월 16일 기준 24,800원이고 한 세트 배송비는 3,000원이에요.",
+                 links=[("naver", "https://naver.me/5t7wRNxs")]),
             dict(name="생활탐구 자석 접이식 수건 건조대 L", date="12.17", thumb="img/rack1214.jpg",
                  note="세탁기 옆면에 자석이 붙는지 먼저 확인하세요. 수건을 걷은 뒤에는 건조대를 접어 둘 수 있어요. 12월 17일 기준 화이트 L은 19,800원이고 배송비는 3,000원이에요.",
                  links=[("naver", "https://naver.me/Gmp29bSD")]),
