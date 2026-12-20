@@ -21,6 +21,9 @@ PAGES = {
         "empty": ("첫 꿀템은 11월 12일 저녁에 올라와요.", ""),
         # item: dict(name, note, date "11.12", thumb "img/x.jpg", links=[(shop, url)])
         "items": [
+            dict(name="와룡물산 투명 창문 단열필름 5m", date="12.20", thumb="img/film1216.jpg",
+                 note="물을 뿌린 유리에 붙이고 시공용 밀대로 물기를 빼는 투명 단열필름이에요. 투명 5m는 12월 16일 기준 36,800원에 무료배송이에요.",
+                 links=[("naver", "https://naver.me/FUivbMJ7")]),
             dict(name="순수백과 편백수 스프레이 500mL+70mL", date="12.19", thumb="img/spray1216.jpg",
                  note="옷이나 패브릭 소파에 뿌리는 편백수 스프레이예요. 500mL와 70mL 각 한 병이 든 세트는 12월 16일 기준 24,800원이고 한 세트 배송비는 3,000원이에요.",
                  links=[("naver", "https://naver.me/5t7wRNxs")]),
