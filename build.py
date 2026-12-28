@@ -21,6 +21,9 @@ PAGES = {
         "empty": ("첫 꿀템은 11월 12일 저녁에 올라와요.", ""),
         # item: dict(name, note, date "11.12", thumb "img/x.jpg", links=[(shop, url)])
         "items": [
+            dict(name="오프더프라임 와이드형 앞유리 덮개", date="12.28", thumb="img/cover1222.jpg",
+                 note="차를 세워 두고 앞유리에 펼치는 덮개예요. 양옆 주머니로 사이드미러를 덮고, 아래 고리는 휠에 걸어요. 와이드형 1장은 12월 28일 기준 11,500원이고 배송비는 3,000원이에요.",
+                 links=[("naver", "https://naver.me/IIDX8o8Z")]),
             dict(name="와룡물산 투명 창문 단열필름 5m", date="12.20", thumb="img/film1216.jpg",
                  note="물을 뿌린 유리에 붙이고 시공용 밀대로 물기를 빼는 투명 단열필름이에요. 투명 5m는 12월 16일 기준 36,800원에 무료배송이에요.",
                  links=[("naver", "https://naver.me/FUivbMJ7")]),
