@@ -21,6 +21,9 @@ PAGES = {
         "empty": ("첫 꿀템은 11월 12일 저녁에 올라와요.", ""),
         # item: dict(name, note, date "11.12", thumb "img/x.jpg", links=[(shop, url)])
         "items": [
+            dict(name="카르닉 체인 아이젠 23P S 레드", date="12.29", thumb="img/cleat1222.jpg",
+                 note="등산화에 씌우는 체인 아이젠이에요. 앞코부터 걸고 고무를 뒤꿈치까지 당긴 뒤 발등에서 밴드를 감아 고정해요. 화면 속 23P S 레드(230~245mm)는 12월 29일 기준 29,900원이고 배송비는 무료예요.",
+                 links=[("naver", "https://naver.me/GWWDXhmP")]),
             dict(name="오프더프라임 와이드형 앞유리 덮개", date="12.28", thumb="img/cover1222.jpg",
                  note="차를 세워 두고 앞유리에 펼치는 덮개예요. 양옆 주머니로 사이드미러를 덮고, 아래 고리는 휠에 걸어요. 와이드형 1장은 12월 28일 기준 11,500원이고 배송비는 3,000원이에요.",
                  links=[("naver", "https://naver.me/IIDX8o8Z")]),
